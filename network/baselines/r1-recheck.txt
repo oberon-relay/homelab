@@ -1,0 +1,84 @@
+
+% Please answer 'yes' or 'no'.
+Would you like to enter the initial configuration dialog? [yes/no]: no
+
+
+Press RETURN to get started!
+
+
+*Jan  1 00:01:10.259: %IFMGR-7-NO_IFINDEX_FILE: Unable to open nvram:/ifIndex-table No such file or directory
+Jan  2 12:00:05.023: %LINK-3-UPDOWN: Interface GigabitEthernet0/0, changed state to up
+Jan  2 12:00:05.023: %LINK-3-UPDOWN: Interface GigabitEthernet0/1, changed state to up
+Jan  2 12:00:06.023: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0, changed state to down
+Jan  2 12:00:06.023: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to down
+Jan  2 12:29:21.563: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to administratively down
+Jan  2 12:29:21.567: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to administratively down
+Jan  2 12:29:22.031: %IP-5-WEBINST_KILL: Terminating DNS process
+Jan  2 12:29:26.115: %SYS-5-RESTART: System restarted --
+Cisco IOS Software, 2800 Software (C2800NM-IPBASEK9-M), Version 15.1(4)M10, RELEASE SOFTWARE (fc2)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2015 by Cisco Systems, Inc.
+Compiled Tue 24-Mar-15 09:00 by prod_rel_team
+Jan  2 12:29:26.119: %SNMP-5-COLDSTART: SNMP agent on host Router is undergoing a cold start
+Router>terminal length 0
+Router>show version
+Cisco IOS Software, 2800 Software (C2800NM-IPBASEK9-M), Version 15.1(4)M10, RELEASE SOFTWARE (fc2)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2015 by Cisco Systems, Inc.
+Compiled Tue 24-Mar-15 09:00 by prod_rel_team
+
+ROM: System Bootstrap, Version 12.4(13r)T11, RELEASE SOFTWARE (fc1)
+
+Router uptime is 29 minutes
+System returned to ROM by power-on
+System restarted at 11:59:51 UTC Mon Jan 2 2006
+System image file is "flash:c2800nm-ipbasek9-mz.151-4.M10.bin"
+Last reload type: Normal Reload
+
+
+This product contains cryptographic features and is subject to United
+States and local country laws governing import, export, transfer and
+use. Delivery of Cisco cryptographic products does not imply
+third-party authority to import, export, distribute or use encryption.
+Importers, exporters, distributors and users are responsible for
+compliance with U.S. and local country laws. By using this product you
+agree to comply with applicable laws and regulations. If you are unable
+to comply with U.S. and local laws, return this product immediately.
+
+A summary of U.S. laws governing Cisco cryptographic products may be found at:
+http://www.cisco.com/wwl/export/crypto/tool/stqrg.html
+
+If you require further assistance please contact us by sending email to
+export@cisco.com.
+
+Cisco 2821 (revision 1.0) with 251904K/10240K bytes of memory.
+Processor board ID FTX1338AH3N
+2 Gigabit Ethernet interfaces
+DRAM configuration is 64 bits wide with parity enabled.
+239K bytes of non-volatile configuration memory.
+125440K bytes of ATA CompactFlash (Read/Write)
+
+
+License Info:
+
+License UDI:
+
+-------------------------------------------------
+Device#	  PID			SN
+-------------------------------------------------
+*0  	  CISCO2821             FTX1338AH3N     
+
+
+
+Configuration register is 0x2102
+
+Router>show inventory
+NAME: "2821 chassis", DESCR: "2821 chassis"
+PID: CISCO2821         , VID: V05 , SN: FTX1338AH3N
+
+
+Router>shop w ip interface bf rief
+Interface                  IP-Address      OK? Method Status                Protocol
+GigabitEthernet0/0         unassigned      YES unset  administratively down down    
+GigabitEthernet0/1         unassigned      YES unset  administratively down down    
+Router>
